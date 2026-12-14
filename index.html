@@ -1,0 +1,786 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maccarone's · Pasta fresca · Fast food · Poke di pasta — Vairano Patenora</title>
+<meta name="description" content="Maccarone's, EST. 1968. Pasta fresca, fast food e poke di pasta. Veloce come un fast food, buono come a casa. Via Napoli 293, Vairano Patenora (CE). Tel 353 234 2512.">
+<meta property="og:title" content="Maccarone's · Pasta fresca · Fast food · Poke di pasta">
+<meta property="og:description" content="Veloce come un fast food • Buono come a casa. Via Napoli 293, Vairano Patenora (CE).">
+<meta property="og:image" content="assets/foto/02_pasta_e_farina_in_volo.jpg">
+<meta name="theme-color" content="#2B2E7F">
+<link rel="icon" href="assets/marchio.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;0,900;1,500;1,600;1,700&family=Cabin:wght@400;500;600;700&family=Cabin+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"Maccarone's","servesCuisine":["Pasta fresca","Italiana"],"telephone":"+39 353 234 2512",
+ "address":{"@type":"PostalAddress","streetAddress":"Via Napoli, 293","postalCode":"81058","addressLocality":"Vairano Patenora","addressRegion":"CE","addressCountry":"IT"},"foundingDate":"1968"}
+</script>
+<style>
+:root{--blu:#2B2E7F;--blu2:#1d1f5c;--giallo:#F9B233;--rosso:#BE1522;--crema:#EEE3CF;--crema2:#F8EFDC;--bronzo:#B37717;
+  --serif:'Playfair Display',Georgia,serif;--sans:'Cabin',system-ui,sans-serif;--cond:'Cabin Condensed','Cabin',sans-serif;--gill:'Gill Sans','Gill Sans MT','Cabin',sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+html{background:var(--crema2);overflow-x:clip}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{font-family:var(--sans);color:var(--blu);-webkit-font-smoothing:antialiased;overflow-x:hidden;font-variant-numeric:lining-nums}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--giallo);color:var(--blu)}
+
+/* grana */
+body:after{content:"";position:fixed;inset:-50%;z-index:90;pointer-events:none;opacity:.06;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation:grain 1.2s steps(6) infinite}
+@keyframes grain{0%{transform:translate(0,0)}20%{transform:translate(-3%,2%)}40%{transform:translate(2%,-4%)}60%{transform:translate(-4%,-1%)}80%{transform:translate(3%,3%)}100%{transform:translate(0,0)}}
+
+/* PRELOADER */
+#loader{position:fixed;inset:0;z-index:100;background:var(--blu);display:grid;place-items:center;color:var(--crema2)}
+#loader .in{display:flex;flex-direction:column;align-items:center;gap:22px}
+#loader img{width:110px;opacity:0;transform:translateY(20px) scale(.8)}
+#loader .bar{width:180px;height:3px;background:rgba(248,239,220,.18);border-radius:3px;overflow:hidden}
+#loader .bar i{display:block;height:100%;width:0;background:var(--giallo)}
+#loader .num{font:600 13px var(--gill);letter-spacing:4px}
+#loader .curt{position:absolute;inset:0;display:flex;pointer-events:none}
+#loader .curt span{flex:1;background:var(--giallo);transform:scaleY(0);transform-origin:bottom}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:18px clamp(18px,4vw,48px);transition:background .4s,padding .4s,box-shadow .4s}
+nav.solid{background:rgba(248,239,220,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding-top:10px;padding-bottom:10px;box-shadow:0 1px 0 rgba(43,46,127,.08)}
+nav .brand{display:flex;align-items:center;gap:12px}
+nav .brand img{height:44px;width:auto}
+nav .brand b{font:700 17px var(--gill);letter-spacing:2px}
+nav ul{display:flex;gap:30px;list-style:none;font:600 13px var(--gill);letter-spacing:2.5px;text-transform:uppercase}
+nav ul a{position:relative;padding:6px 0}
+nav ul a:after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--rosso);transform:scaleX(0);transform-origin:right;transition:transform .4s cubic-bezier(.7,0,.2,1)}
+nav ul a:hover:after{transform:scaleX(1);transform-origin:left}
+.cta{display:inline-flex;align-items:center;gap:10px;background:var(--blu);color:var(--crema2);font:700 14px var(--sans);letter-spacing:1.5px;padding:13px 22px;border-radius:40px;position:relative;overflow:hidden;isolation:isolate;transition:transform .3s}
+.cta:before{content:"";position:absolute;inset:0;background:var(--rosso);z-index:-1;transform:translateY(101%);transition:transform .45s cubic-bezier(.7,0,.2,1)}
+.cta:hover:before{transform:translateY(0)}
+.cta svg{width:17px;height:17px}
+.cta.gial{background:var(--giallo);color:var(--blu)}
+.cta.gial:hover{color:var(--crema2)}
+.burger{display:none}
+
+/* HERO */
+#hero{position:relative;height:100svh;min-height:640px;overflow:hidden;background:radial-gradient(120% 90% at 50% 40%,#fbf4e6 0%,var(--crema2) 45%,var(--crema) 100%)}
+#gl{position:absolute;inset:0;width:100%;height:100%}
+.hero-txt:before{content:"";position:absolute;left:50%;top:50%;width:min(1100px,110vw);height:78%;transform:translate(-50%,-50%);background:radial-gradient(closest-side,rgba(248,239,220,.92),rgba(248,239,220,.6) 55%,transparent);z-index:-1}
+.hero-txt{position:absolute;inset:0;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;pointer-events:none;padding:0 20px}
+.hero-txt .logo{width:min(380px,62vw);filter:drop-shadow(0 18px 30px rgba(43,46,127,.18))}
+.badge{display:inline-flex;align-items:center;gap:10px;margin-top:28px;background:var(--rosso);color:var(--crema2);font:700 13px var(--gill);letter-spacing:4px;padding:10px 20px;border-radius:30px;text-transform:uppercase}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--giallo);animation:pulse 1.6s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(249,178,51,.8)}100%{box-shadow:0 0 0 12px rgba(249,178,51,0)}}
+.hero-txt h1{font:800 clamp(34px,6.2vw,92px)/.98 var(--serif);margin-top:22px;letter-spacing:-.5px}
+.hero-txt h1 em{font-style:italic;font-weight:600;color:var(--rosso)}
+.hero-txt h1 .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em}
+.hero-txt h1 .w>span{display:inline-block;transform:translateY(110%)}
+.hero-txt .sub{margin-top:18px;font:600 clamp(12px,1.3vw,15px) var(--gill);letter-spacing:5px;text-transform:uppercase}
+.hero-txt .sub b{color:var(--giallo);margin:0 10px}
+.scroll{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);font:600 11px var(--gill);letter-spacing:4px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.scroll i{width:1px;height:46px;background:linear-gradient(var(--blu),transparent);animation:drip 2s infinite}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+.onde{position:absolute;pointer-events:none;z-index:2}
+
+/* MARQUEE */
+.marquee{background:var(--blu);color:var(--crema2);overflow:hidden;padding:22px 0;position:relative;z-index:3;transform:rotate(-1.6deg) scale(1.04);margin:-20px 0 0;box-shadow:0 20px 40px -20px rgba(29,31,92,.6)}
+.marquee .track{display:flex;width:max-content;animation:mq 26s linear infinite}
+.marquee span{font:800 clamp(28px,4vw,54px)/1 var(--serif);white-space:nowrap;padding-right:40px;display:flex;align-items:center;gap:40px}
+.marquee span em{font-style:italic;font-weight:600;color:var(--giallo)}
+.marquee span img{height:.9em;width:auto}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+section{position:relative}
+.wrap{width:min(1240px,92vw);margin:0 auto}
+.kicker{font:700 12px var(--gill);letter-spacing:5px;text-transform:uppercase;color:var(--rosso);display:flex;align-items:center;gap:14px}
+.kicker:before{content:"";width:34px;height:2px;background:var(--giallo)}
+.h2{font:800 clamp(40px,6vw,88px)/.95 var(--serif);letter-spacing:-1px;margin-top:16px}
+.h2 em{font-style:italic;font-weight:600;color:var(--rosso)}
+.reveal-line{display:block;overflow:hidden;padding-bottom:.14em;margin-bottom:-.14em}
+.reveal-line>span{display:block}
+
+/* APERTURA */
+#apertura{padding:150px 0 120px}
+.ap-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:center}
+.ap-txt p.lead{font:italic 500 clamp(22px,2.4vw,32px)/1.35 var(--serif);margin-top:30px;color:var(--blu)}
+.pills{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.pills span{border:2px solid var(--blu);border-radius:40px;padding:10px 20px;font:700 13px var(--gill);letter-spacing:3px;text-transform:uppercase}
+.pills span:nth-child(2){background:var(--giallo);border-color:var(--giallo)}
+.pills span:nth-child(3){background:var(--rosso);border-color:var(--rosso);color:var(--crema2)}
+.ap-txt .est{display:flex;align-items:baseline;gap:18px;margin-top:46px}
+.ap-txt .est b{font:900 clamp(70px,9vw,130px)/.8 var(--serif);color:transparent;-webkit-text-stroke:2px var(--blu)}
+.ap-txt .est span{font:700 13px var(--gill);letter-spacing:5px}
+.phone{position:relative;justify-self:center;width:min(360px,80vw);aspect-ratio:9/16;border-radius:38px;padding:10px;background:var(--blu);box-shadow:0 60px 80px -40px rgba(29,31,92,.55),0 0 0 2px rgba(43,46,127,.2);transform-style:preserve-3d;will-change:transform}
+.phone video{width:100%;height:100%;object-fit:cover;border-radius:30px;background:#222}
+.phone .tag{position:absolute;left:-34px;top:12%;background:var(--giallo);font:800 22px/1 var(--serif);padding:14px 18px;border-radius:14px;transform:rotate(-8deg) translateZ(60px);box-shadow:0 20px 30px -12px rgba(0,0,0,.3)}
+.phone .tag2{left:auto;right:-30px;top:auto;bottom:14%;background:var(--rosso);color:var(--crema2);transform:rotate(7deg) translateZ(60px);font:italic 600 20px/1 var(--serif)}
+
+/* MENU */
+#menu{background:var(--blu);color:var(--crema2);padding:140px 0 150px;overflow:hidden}
+#menu .kicker{color:var(--giallo)}
+#menu .kicker:before{background:var(--rosso)}
+#menu .h2 em{color:var(--giallo)}
+.menu-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
+.menu-head p{font:italic 500 22px var(--serif);max-width:360px;opacity:.9}
+.menu-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;margin-top:70px;perspective:1400px}
+.mcard{background:rgba(248,239,220,.04);border:1px solid rgba(248,239,220,.14);border-radius:28px;padding:38px 38px 30px;position:relative;overflow:hidden;transform-style:preserve-3d;transition:border-color .4s,background .4s}
+.mcard:hover{border-color:rgba(249,178,51,.6);background:rgba(248,239,220,.07)}
+.mcard .glow{position:absolute;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(249,178,51,.28),transparent 65%);pointer-events:none;transform:translate(-50%,-50%);opacity:0;transition:opacity .4s}
+.mcard:hover .glow{opacity:1}
+.mcard h3{display:flex;align-items:center;gap:16px;font:800 30px var(--serif);letter-spacing:2px}
+.mcard h3 i{flex:1;height:3px;background:var(--giallo);border-radius:3px}
+.mcard h3 small{font:700 12px var(--gill);letter-spacing:3px;color:var(--giallo)}
+.voce{display:flex;align-items:baseline;gap:12px;padding:16px 0;border-bottom:1px dashed rgba(248,239,220,.16)}
+.voce:last-child{border-bottom:0}
+.voce .n{font:700 25px var(--cond);white-space:nowrap}
+.voce .d{font:400 17px var(--sans);opacity:.75;flex:1}
+.voce .p{font:700 24px var(--sans);color:var(--giallo);white-space:nowrap}
+.voce .p small{font-size:.65em;margin-right:3px}
+
+/* POKE */
+#poke{background:radial-gradient(90% 80% at 30% 55%,#fffaf0 0%,var(--crema2) 55%,var(--crema) 100%);overflow:hidden}
+.poke-pin{height:100svh;display:flex;align-items:center}
+.poke-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:center;width:min(1300px,94vw);margin:0 auto}
+#bowl{width:100%;height:min(82svh,760px);position:relative}
+#bowl canvas{width:100%!important;height:100%!important;display:block}
+.poke-txt .big{font:900 clamp(50px,7vw,118px)/.82 var(--serif);letter-spacing:-3px;margin-top:16px}
+.poke-txt .big em{display:block;font-style:italic;font-weight:600;color:var(--rosso);letter-spacing:-2px}
+.poke-txt .pill{display:inline-block;margin-top:34px;background:var(--blu);color:var(--crema2);font:700 15px var(--sans);letter-spacing:6px;padding:16px 28px;border-radius:50px}
+.fill{margin-top:42px;max-width:360px}
+.kgnote{grid-column:1/-1;display:inline-block;justify-self:start;background:var(--giallo);color:var(--blu);font:700 13px var(--gill);letter-spacing:4px;text-transform:uppercase;padding:9px 18px;border-radius:40px;margin-bottom:6px}
+.lrow b small{font-size:.62em;opacity:.7;margin-left:3px}
+.fill .lab{display:flex;justify-content:space-between;align-items:baseline;font:700 12px var(--gill);letter-spacing:4px;text-transform:uppercase}
+.fill .lab b{font:800 22px var(--serif);letter-spacing:0;color:var(--rosso)}
+.fill .bar{height:8px;border-radius:8px;background:rgba(43,46,127,.12);margin-top:12px;overflow:hidden}
+.fill .bar i{display:block;height:100%;width:0;border-radius:8px;background:linear-gradient(90deg,var(--giallo),var(--rosso))}
+
+/* LISTINO */
+#listino{padding:140px 0;background:var(--crema);position:relative;overflow:hidden}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-top:50px}
+.tabs button{all:unset;cursor:pointer;font:700 13px var(--gill);letter-spacing:3px;text-transform:uppercase;padding:14px 22px;border-radius:40px;border:2px solid var(--blu);transition:background .3s,color .3s}
+.tabs button.on,.tabs button:hover{background:var(--blu);color:var(--crema2)}
+.panel{display:none;grid-template-columns:repeat(2,1fr);gap:20px 70px;margin-top:50px}
+.panel.on{display:grid}
+.lblock h4{font:800 22px var(--serif);letter-spacing:2px;display:flex;align-items:center;gap:14px;margin:18px 0 6px}
+.lblock h4 i{flex:1;height:3px;background:var(--giallo);border-radius:2px}
+.lrow{display:flex;align-items:baseline;gap:10px;padding:9px 0}
+.lrow span{font:600 20px var(--cond);white-space:nowrap}
+.lrow i{flex:1;border-bottom:2px dotted rgba(43,46,127,.3);transform:translateY(-5px)}
+.lrow b{font:700 19px var(--sans);white-space:nowrap}
+.lnote{font:italic 500 18px var(--serif);color:var(--bronzo);margin-top:40px}
+.listino-m{position:absolute;right:-80px;top:80px;width:420px;opacity:.06;pointer-events:none}
+
+/* GALLERY: giostra 3D */
+#galleria{background:radial-gradient(80% 70% at 50% 45%,#34389a 0%,var(--blu) 40%,var(--blu2) 100%);color:var(--crema2);overflow:hidden;padding:130px 0 80px;position:relative}
+.gal-head{text-align:center;position:relative;z-index:3}
+.gal-head .kicker{color:var(--giallo);justify-content:center}
+.gal-head .kicker:after{content:"";width:34px;height:2px;background:var(--giallo)}
+.gal-bg{position:absolute;left:50%;top:54%;transform:translate(-50%,-50%);font:900 clamp(90px,19vw,330px)/1 var(--serif);white-space:nowrap;color:transparent;-webkit-text-stroke:1.5px rgba(249,178,51,.28);pointer-events:none;letter-spacing:-4px}
+.stage{position:relative;height:clamp(460px,70vh,720px);perspective:1700px;perspective-origin:50% 40%;margin-top:30px;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.stage.drag{cursor:grabbing}
+.ring{position:absolute;left:50%;top:42%;width:0;height:0;transform-style:preserve-3d}
+.gcard{position:absolute;width:var(--cw);height:calc(var(--cw)*1.4);left:calc(var(--cw)/-2);top:calc(var(--cw)*-.7);margin:0;border-radius:16px;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden;-webkit-box-reflect:below 14px linear-gradient(transparent 62%,rgba(255,255,255,.22));box-shadow:0 30px 60px -20px rgba(0,0,0,.6);outline:3px solid transparent;outline-offset:-3px;transition:outline-color .3s}
+.gcard:hover{outline-color:var(--giallo)}
+.gcard img{width:100%;height:100%;object-fit:cover;pointer-events:none}
+.gcard .shade{position:absolute;inset:0;background:#0e1040;pointer-events:none}
+.gal-hint{text-align:center;font:700 11px var(--gill);letter-spacing:4px;text-transform:uppercase;opacity:.7;position:relative;z-index:3}
+.gal-hint i{display:inline-block;width:26px;height:2px;background:var(--giallo);vertical-align:middle;margin:0 12px}
+#lb{position:fixed;inset:0;z-index:95;background:rgba(14,16,64,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);display:none;align-items:center;justify-content:center}
+#lb.on{display:flex}
+#lb img{max-height:88svh;max-width:90vw;border-radius:14px;box-shadow:0 40px 80px rgba(0,0,0,.6)}
+#lb button{all:unset;cursor:pointer;position:absolute;color:var(--crema2);font:300 46px/1 var(--sans);width:60px;height:60px;display:grid;place-items:center;border-radius:50%;background:rgba(248,239,220,.08)}
+#lb button:hover{background:var(--giallo);color:var(--blu)}
+#lb .x{top:22px;right:22px;font-size:34px}
+#lb .pv{left:22px;top:50%;transform:translateY(-50%)}
+#lb .nx{right:22px;top:50%;transform:translateY(-50%)}
+
+/* DOVE */
+#dove{padding:140px 0 120px;background:var(--crema2)}
+.dove-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:stretch;margin-top:60px}
+.info{display:flex;flex-direction:column;gap:18px}
+.icard{display:flex;gap:20px;align-items:center;background:#fff8ec;border:1px solid rgba(43,46,127,.1);border-radius:24px;padding:26px;transition:transform .35s,box-shadow .35s}
+.icard:hover{transform:translateY(-4px);box-shadow:0 30px 40px -24px rgba(43,46,127,.35)}
+.icard .ic{width:60px;height:60px;border-radius:50%;display:grid;place-items:center;flex:none}
+.icard .ic svg{width:28px;height:28px}
+.icard small{font:700 11px var(--gill);letter-spacing:4px;color:var(--rosso);text-transform:uppercase}
+.icard p{font:700 22px/1.25 var(--sans);margin-top:4px}
+.icard p.big{font:800 34px var(--sans);letter-spacing:1px}
+.map{position:relative;border-radius:30px;overflow:hidden;min-height:480px;box-shadow:0 50px 70px -40px rgba(29,31,92,.55);transform-style:preserve-3d}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:saturate(.85) contrast(1.02)}
+.map .pin{position:absolute;right:16px;top:16px;background:var(--blu);color:var(--crema2);border-radius:18px;padding:14px 18px;display:flex;gap:12px;align-items:center;font:700 14px var(--sans);box-shadow:0 20px 30px -14px rgba(0,0,0,.4);pointer-events:none}
+.map .pin img{width:34px}
+.map .pin span{display:block;font:600 11px var(--gill);letter-spacing:3px;color:var(--giallo)}
+
+/* FOOTER */
+footer{background:var(--blu);color:var(--crema2);padding:110px 0 40px;position:relative;overflow:hidden}
+.foot-big{font:900 clamp(56px,13vw,210px)/.85 var(--serif);letter-spacing:-4px;text-align:center}
+.foot-big em{font-style:italic;font-weight:600;color:var(--giallo)}
+.foot-row{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap;margin-top:80px;padding-top:30px;border-top:1px solid rgba(248,239,220,.15);font:600 13px var(--gill);letter-spacing:2.5px}
+.foot-row img{height:70px}
+.foot-row .tri{display:flex;height:6px;width:120px;border-radius:4px;overflow:hidden}
+.foot-row .tri i{flex:1}
+
+/* responsive */
+@media (max-width:960px){
+  nav ul{display:none}
+  nav .cta span{display:none}
+  .ap-grid,.poke-grid,.dove-grid{grid-template-columns:1fr}
+  .menu-grid{grid-template-columns:1fr}
+  .panel{grid-template-columns:1fr}
+  .phone{margin-top:20px}
+  .poke-grid{gap:0}
+  .poke-grid #bowl{order:-1;height:50svh}
+  .poke-txt{text-align:center}
+  .poke-txt .kicker{justify-content:center}
+  .poke-txt .big{font-size:46px;margin-top:6px}
+  .poke-txt .pill{margin-top:16px}
+  .fill{margin:20px auto 0}
+  #galleria{padding:90px 0 60px}
+  .stage{height:400px;margin-top:0}
+  .ring{top:48%}
+  .gal-hint{font-size:10px;letter-spacing:3px}
+  .gal-hint i{width:14px;margin:0 6px}
+  .poke-grid #bowl{height:52svh}
+  .mcard{padding:28px 24px 20px}
+  .voce{flex-wrap:wrap}
+  .voce .d{flex-basis:100%;order:3;margin-top:-2px}
+  .map{min-height:380px}
+  .lrow span{white-space:normal}
+  .poke-txt .pill{font-size:13px;letter-spacing:3px;padding:14px 20px}
+  .tabs button{padding:11px 16px;font-size:12px}
+  .hero-txt h1{font-size:40px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+</head>
+<body>
+
+<div id="loader"><div class="in"><img src="assets/marchio_neg.png" alt=""><div class="bar"><i></i></div><div class="num">0%</div></div>
+  <div class="curt"><span></span><span></span><span></span><span></span><span></span></div></div>
+
+<nav id="nav">
+  <a class="brand" href="#hero"><img src="assets/marchio.png" alt="Maccarone's"><b>MACCARONE’S</b></a>
+  <ul><li><a href="#apertura">Apertura</a></li><li><a href="#menu">Menù</a></li><li><a href="#poke">Carbonara</a></li><li><a href="#listino">Banco</a></li><li><a href="#dove">Dove siamo</a></li></ul>
+  <a class="cta" href="tel:+393532342512"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg><span>353 234 2512</span></a>
+</nav>
+
+<!-- HERO 3D -->
+<section id="hero">
+  <canvas id="gl"></canvas>
+  <div class="hero-txt">
+    <img class="logo" src="assets/logo.png" alt="Maccarone's EST. 1968">
+    <div class="badge"><i></i>Nuova apertura</div>
+    <h1><span class="w"><span>Veloce</span></span> <span class="w"><span>come</span></span> <span class="w"><span>un</span></span> <span class="w"><span>fast&nbsp;food,</span></span><br><span class="w"><span><em>buono</em></span></span> <span class="w"><span><em>come</em></span></span> <span class="w"><span><em>a&nbsp;casa</em></span></span></h1>
+    <div class="sub">Pasta fresca<b>•</b>Fast food<b>•</b>Poke di pasta</div>
+  </div>
+  <div class="scroll">SCORRI<i></i></div>
+</section>
+
+<div class="marquee"><div class="track">
+  <span>Pasta fresca <img src="assets/marchio_neg.png" alt=""> <em>Fast food</em> <img src="assets/marchio_neg.png" alt=""> Poke di pasta <img src="assets/marchio_neg.png" alt=""> <em>Est. 1968</em> <img src="assets/marchio_neg.png" alt=""></span>
+  <span>Pasta fresca <img src="assets/marchio_neg.png" alt=""> <em>Fast food</em> <img src="assets/marchio_neg.png" alt=""> Poke di pasta <img src="assets/marchio_neg.png" alt=""> <em>Est. 1968</em> <img src="assets/marchio_neg.png" alt=""></span>
+</div></div>
+
+<!-- APERTURA -->
+<section id="apertura">
+  <div class="wrap ap-grid">
+    <div class="ap-txt">
+      <div class="kicker">Nuova apertura · Vairano Patenora</div>
+      <h2 class="h2"><span class="reveal-line"><span>Pasta fresca</span></span><span class="reveal-line"><span><em>e poke di pasta</em></span></span></h2>
+      <p class="lead">Veloce come un fast food, buono come a casa.</p>
+      <div class="pills"><span>Pasta fresca</span><span>Fast food</span><span>Poke di pasta</span></div>
+      <div class="est"><b>1968</b><span>EST.</span></div>
+    </div>
+    <div class="phone" id="phone">
+      <video src="assets/video/pasta.mp4" poster="assets/video/pasta_poster.jpg" muted loop playsinline autoplay preload="metadata"></video>
+      <div class="tag">Pasta fresca</div>
+      <div class="tag tag2">fast food</div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section id="menu">
+  <div class="wrap">
+    <div class="menu-head">
+      <div><div class="kicker">Il menù</div><h2 class="h2"><span class="reveal-line"><span>Pasta fresca</span></span><span class="reveal-line"><span><em>· fast food</em></span></span></h2></div>
+      <p>Veloce come un fast food, buona come a casa.</p>
+    </div>
+    <div class="menu-grid" id="menuGrid"></div>
+  </div>
+</section>
+
+<!-- POKE -->
+<section id="poke">
+  <div class="poke-pin">
+    <div class="poke-grid">
+      <div id="bowl"></div>
+      <div class="poke-txt">
+        <div class="kicker">Fast food</div>
+        <div class="big"><span class="reveal-line"><span>Tonnarello</span></span><span class="reveal-line"><span><em>carbonara</em></span></span></div>
+        <div class="pill">€ 6,50</div>
+        <div class="fill"><div class="lab"><span>Scorri e impiatta</span><b id="fillNum">0%</b></div><div class="bar"><i id="fillBar"></i></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LISTINO -->
+<section id="listino">
+  <img class="listino-m" src="assets/marchio.png" alt="">
+  <div class="wrap">
+    <div class="kicker">Al banco</div>
+    <h2 class="h2"><span class="reveal-line"><span>Da portare</span></span><span class="reveal-line"><span><em>a casa</em></span></span></h2>
+    <div class="tabs" id="tabs"></div>
+    <div id="panels"></div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="galleria">
+  <div class="gal-bg">Maccarone’s</div>
+  <div class="gal-head"><div class="kicker">Galleria</div></div>
+  <div class="stage" id="stage"><div class="ring" id="ring"></div></div>
+  <div class="gal-hint"><i></i>Trascina per girare · tocca una foto<i></i></div>
+</section>
+<div id="lb"><img alt=""><button class="x" aria-label="Chiudi">×</button><button class="pv" aria-label="Precedente">‹</button><button class="nx" aria-label="Successiva">›</button></div>
+
+<!-- DOVE -->
+<section id="dove">
+  <div class="wrap">
+    <div class="kicker">Dove siamo</div>
+    <h2 class="h2"><span class="reveal-line"><span>Ti aspettiamo</span></span><span class="reveal-line"><span><em>in Via Napoli</em></span></span></h2>
+    <div class="dove-grid">
+      <div class="info">
+        <a class="icard" href="https://www.google.com/maps/dir/?api=1&destination=Via+Napoli+293,+81058+Vairano+Patenora+CE" target="_blank" rel="noopener">
+          <div class="ic" style="background:var(--rosso)"><svg viewBox="0 0 24 24" fill="#F8EFDC"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></div>
+          <div><small>Indirizzo</small><p>Via Napoli, 293<br>81058 Vairano Patenora (CE)</p></div>
+        </a>
+        <a class="icard" href="tel:+393532342512">
+          <div class="ic" style="background:var(--giallo)"><svg viewBox="0 0 24 24" fill="#2B2E7F"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg></div>
+          <div><small>Chiamaci</small><p class="big">353 234 2512</p></div>
+        </a>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:8px">
+          <a class="cta" href="https://www.google.com/maps/dir/?api=1&destination=Via+Napoli+293,+81058+Vairano+Patenora+CE" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.7 11.3l-9-9a1 1 0 0 0-1.4 0l-9 9a1 1 0 0 0 0 1.4l9 9a1 1 0 0 0 1.4 0l9-9a1 1 0 0 0 0-1.4zM14 14.5V12h-4v3H8v-4a1 1 0 0 1 1-1h5V7.5l3.5 3.5-3.5 3.5z"/></svg>Portami lì</a>
+          <a class="cta gial" href="tel:+393532342512">Chiama ora</a>
+        </div>
+      </div>
+      <div class="map" id="map">
+        <iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mappa Maccarone's" src="https://www.google.com/maps?q=Via+Napoli+293,+81058+Vairano+Patenora+CE&z=16&output=embed"></iframe>
+        <div class="pin"><img src="assets/marchio_neg.png" alt=""><div><span>SIAMO QUI</span>Maccarone’s</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-big">Maccarone’s<br><em>est. 1968</em></div>
+    <div class="foot-row">
+      <img src="assets/logo_neg.png" alt="Maccarone's">
+      <div>VELOCE COME UN FAST FOOD <span style="color:var(--giallo)">•</span> BUONO COME A CASA</div>
+      <div class="tri"><i style="background:var(--giallo)"></i><i style="background:var(--crema)"></i><i style="background:var(--rosso)"></i></div>
+      <div>VIA NAPOLI 293 · VAIRANO PATENORA · <a href="tel:+393532342512">353 234 2512</a></div>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ---------- DATI (solo contenuti del cliente) ---------- */
+const MENU = [
+  ["FAST FOOD", [["Carbonara / Amatriciana / Cacio e pepe","","6,50"],["Scarpariello","","6"],["Ragù / Nerano","","7"],["Bolognese","","7"]]],
+  ["SPECIAL", [["Tortellini","panna e prosciutto","8"],["Pacchero","zucca e salsiccia","8"]]],
+  ["MARE", [["Calamarata","ragù di polpo","10"],["Raviolo","gamberi e funghi shiitake","10"]]],
+  ["RAVIOLI RIPIENI", [["Genovese","","8"],["Braciola","","8"],["Pasta, patate e provola","al grano arso","8"]]],
+];
+const LISTINO = [
+  ["Pasta fresca", "", [["SFOGLIE",[["Uovo",7],["Bianca",5],["Spinaci",7],["Barbabietola",7],["Nero di seppia",10]]],["GNOCCHI",[["Chicche arcobaleno",5.5],["Gnocchi di patate",5],["Cavati acqua e farina",7.5]]],
+                   ["PASTA DA TAGLIO",[["Tagliatelle",7],["Fettuccine",7],["Tagliolini",7],["Tonnarelli",7],["Scialatielli",5]]],["TRAFILATA ALL'UOVO",[["Torciarelli",6.5],["Sedanini",6.5],["Treccioni",6.5],["Spaghettoni",6],["Calamarata",6.5],["Paccheri lisci / rigati",6.5],["Fusilli al ferretto",6.5]]]]],
+  ["Pasta ripiena", "kg", [["PASTA RIPIENA",[["Tortellini classici",14.9],["Cappelletti al prosciutto",15.9],["Ravioli carne",13.9]]],["SPECIAL",[["Tortelli alla braciola",16.9],["Cappellacci gamberi e shiitake",16.9]]],
+                    ["RIPIENI",[["Tortelloni burrata",14.9],["Medaglioni funghi e tartufo",14.9],["Agnolotti ricotta e spinaci",13.9],["Medaglioni alla zucca",13.9],["Cestini patate e provola",14.9],["Tortelli alla genovese",15.9],["Quadroni mozzarella e basilico",14.9],["Tortelloni noci",13.9],["Agnolotti al brasato",15.9],["Mezzaluna carne e mozzarella",14.9],["Ventagli speck e provola",14.9]]]]],
+  ["Pasta da forno", "", [["PASTA DA FORNO",[["Cannelloni carne",13.9],["Cannelloni ricotta e spinaci",12.9],["Lasagna della nonna",14.9],["Lasagna bolognese",14.9],["Rotolo prosciutto e mozzarella",13.9],["Rotolo zucca e salsiccia",12.9],["Crepes porcini",14.9],["Crepes carne e mozzarella",14.9]]]]],
+  ["Gastronomia", "", [["GASTRONOMIA",[["Parmigiana di melanzane"],["Parmigiana di zucchine"],["Vulcano di melanzane"],["Timballo di verdure"],["Cannelloni caserecci"],["Crepes porcini"],["Crepes melanzane"],["Bucatini arrecanati"]]]]],
+];
+const eur = v => "€ " + v.toFixed(2).replace(".", ",");
+
+document.getElementById("menuGrid").innerHTML = MENU.map(([t, vv]) => `
+  <article class="mcard"><div class="glow"></div><h3>${t}<i></i></h3>
+  ${vv.map(([n,d,p]) => `<div class="voce"><span class="n">${n}</span><span class="d">${d}</span><span class="p"><small>€</small>${p}</span></div>`).join("")}</article>`).join("");
+
+const tabs = document.getElementById("tabs"), panels = document.getElementById("panels");
+LISTINO.forEach(([nome, unita, blocchi], i) => {
+  const b = document.createElement("button"); b.textContent = nome; if (!i) b.className = "on"; tabs.appendChild(b);
+  const p = document.createElement("div"); p.className = "panel" + (i ? "" : " on");
+  p.innerHTML = (unita ? `<div class="kgnote">Prezzi al kg</div>` : "") + blocchi.map(([t, rr]) => `<div class="lblock"><h4>${t}<i></i></h4>${rr.map(([n,v]) => `<div class="lrow"><span>${n}</span>${v!=null?`<i></i><b>${eur(v)}${unita ? "<small>/kg</small>" : ""}</b>`:""}</div>`).join("")}</div>`).join("");
+  panels.appendChild(p);
+  b.onclick = () => {
+    tabs.querySelectorAll("button").forEach(x => x.classList.remove("on")); b.classList.add("on");
+    panels.querySelectorAll(".panel").forEach(x => x.classList.remove("on")); p.classList.add("on");
+    if (window.gsap) gsap.from(p.querySelectorAll(".lrow,h4"), {y: 18, opacity: 0, stagger: .025, duration: .5, ease: "power3.out"});
+    window.ScrollTrigger && ScrollTrigger.refresh();
+  };
+});
+</script>
+
+<script type="module">
+import * as THREE from "three";
+import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";
+import { RoundedBoxGeometry } from "three/addons/geometries/RoundedBoxGeometry.js";
+
+const mobile = matchMedia("(max-width:960px)").matches;
+const DPR = Math.min(devicePixelRatio, mobile ? 1.5 : 2);
+
+/* ---------- geometrie di pasta (procedurali) ---------- */
+function fusillo() {
+  const g = [], turns = 3.2, h = 1.7, r = .17;
+  for (let k = 0; k < 3; k++) {
+    const ph = k * Math.PI * 2 / 3;
+    const pts = []; for (let i = 0; i <= 160; i++) { const t = i / 160, a = t * turns * Math.PI * 2 + ph; pts.push(new THREE.Vector3(Math.cos(a) * r, (t - .5) * h, Math.sin(a) * r)); }
+    g.push(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 220, .085, 12, false));
+  }
+  return mergeGeos(g);
+}
+function rigatone(len = 1.15, R = .3) {
+  const g = new THREE.CylinderGeometry(R, R, len, 96, 24, true), p = g.attributes.position, v = new THREE.Vector3();
+  for (let i = 0; i < p.count; i++) {
+    v.fromBufferAttribute(p, i); const a = Math.atan2(v.z, v.x), s = 1 + Math.sin(a * 22) * .035;
+    const bend = Math.pow(v.y / len * 2, 2) * .12; v.x = v.x * s + bend; v.z *= s; p.setXYZ(i, v.x, v.y, v.z);
+  }
+  // spessore: tubo interno
+  const inner = new THREE.CylinderGeometry(R * .78, R * .78, len, 64, 1, true); inner.scale(-1, 1, 1);
+  g.computeVertexNormals(); return mergeGeos([g, inner]);
+}
+function farfalla() {
+  const g = new THREE.PlaneGeometry(1.5, 1, 60, 40), p = g.attributes.position, v = new THREE.Vector3();
+  for (let i = 0; i < p.count; i++) {
+    v.fromBufferAttribute(p, i); const ax = Math.abs(v.x) / .75;
+    const pinch = .28 + .72 * Math.pow(ax, .7);
+    v.y *= pinch; v.y += Math.sin(v.x * 18) * .015 * ax; // bordo ondulato
+    v.z = Math.sin(v.y * 7) * .06 * (1 - ax * .4) + Math.cos(v.x * 4) * .08 * ax + (ax < .15 ? Math.cos(v.y * 9) * .07 : 0);
+    p.setXYZ(i, v.x, v.y, v.z);
+  }
+  g.computeVertexNormals(); return g;
+}
+function tortellino() {
+  const g = new THREE.TorusGeometry(.33, .17, 32, 64, Math.PI * 1.55); g.rotateZ(-Math.PI * .275 - Math.PI / 2);
+  const p = g.attributes.position, v = new THREE.Vector3();
+  for (let i = 0; i < p.count; i++) { v.fromBufferAttribute(p, i); v.z *= .7; v.y += Math.max(0, -v.y) * .05; p.setXYZ(i, v.x, v.y, v.z); }
+  const cap = new THREE.SphereGeometry(.17, 24, 16); // pancia del tortellino chiusa dalle due punte
+  const a1 = Math.PI * .225 - Math.PI / 2 + .02, a2 = a1 - Math.PI * 1.55;
+  const c1 = cap.clone().scale(1, 1, .7).translate(Math.cos(-Math.PI*.275 - Math.PI/2) * .33, Math.sin(-Math.PI*.275 - Math.PI/2) * .33, 0);
+  const ang2 = -Math.PI * .275 - Math.PI / 2 + Math.PI * 1.55;
+  const c2 = cap.clone().scale(1, 1, .7).translate(Math.cos(ang2) * .33, Math.sin(ang2) * .33, 0);
+  g.computeVertexNormals(); return mergeGeos([g, c1, c2]);
+}
+function raviolo() {
+  const g = new RoundedBoxGeometry(.85, .85, .22, 6, .1), p = g.attributes.position, v = new THREE.Vector3();
+  for (let i = 0; i < p.count; i++) {
+    v.fromBufferAttribute(p, i); const d = Math.max(Math.abs(v.x), Math.abs(v.y)) / .425;
+    v.z *= (1 - Math.pow(d, 3)) * 1.15 + .18; // gonfio al centro, bordo schiacciato
+    if (d > .82) { const ang = Math.atan2(v.y, v.x); v.z += Math.sin((Math.abs(v.x) > Math.abs(v.y) ? v.y : v.x) * 50) * .012; }
+    p.setXYZ(i, v.x, v.y, v.z);
+  }
+  g.computeVertexNormals(); return g;
+}
+function mergeGeos(list) {
+  // merge semplice (stessi attributi position/normal/uv)
+  let n = 0, idx = 0; const ls = list.map(g => g.index ? g : g); ls.forEach(g => { n += g.attributes.position.count; idx += g.index ? g.index.count : g.attributes.position.count; });
+  const pos = new Float32Array(n * 3), nor = new Float32Array(n * 3), ind = new Uint32Array(idx); let o = 0, io = 0;
+  ls.forEach(g => {
+    if (!g.attributes.normal) g.computeVertexNormals();
+    pos.set(g.attributes.position.array, o * 3); nor.set(g.attributes.normal.array, o * 3);
+    if (g.index) { for (let i = 0; i < g.index.count; i++) ind[io++] = g.index.array[i] + o; }
+    else { for (let i = 0; i < g.attributes.position.count; i++) ind[io++] = i + o; }
+    o += g.attributes.position.count;
+  });
+  const m = new THREE.BufferGeometry(); m.setAttribute("position", new THREE.BufferAttribute(pos, 3)); m.setAttribute("normal", new THREE.BufferAttribute(nor, 3)); m.setIndex(new THREE.BufferAttribute(ind, 1)); return m;
+}
+
+/* texture "ruvida" di pasta trafilata al bronzo */
+function roughTex() {
+  const c = document.createElement("canvas"); c.width = c.height = 256; const x = c.getContext("2d");
+  const im = x.createImageData(256, 256); for (let i = 0; i < im.data.length; i += 4) { const v = 120 + Math.random() * 135; im.data[i] = im.data[i+1] = im.data[i+2] = v; im.data[i+3] = 255; }
+  x.putImageData(im, 0, 0); const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(3, 3); return t;
+}
+const BUMP = roughTex();
+const PASTA = {
+  uovo: 0xF2C060, uovo2: 0xE9B04A, spinaci: 0x6E8F3A, barbabietola: 0xB2304B, seppia: 0x24242c,
+};
+function mat(col, opts = {}) {
+  return new THREE.MeshPhysicalMaterial(Object.assign({ color: col, roughness: .62, metalness: 0, sheen: .6, sheenRoughness: .5, sheenColor: new THREE.Color(0xfff1d0),
+    clearcoat: .08, bumpMap: BUMP, bumpScale: .6, side: THREE.DoubleSide }, opts));
+}
+
+function makeRenderer(canvas, alpha = true) {
+  const r = new THREE.WebGLRenderer({ canvas, antialias: true, alpha, powerPreference: "high-performance" });
+  r.setPixelRatio(DPR); r.toneMapping = THREE.ACESFilmicToneMapping; r.toneMappingExposure = 1.05; r.outputColorSpace = THREE.SRGBColorSpace;
+  return r;
+}
+function envFor(r, scene) { const pm = new THREE.PMREMGenerator(r); scene.environment = pm.fromScene(new RoomEnvironment(), .04).texture; }
+
+/* ================= HERO ================= */
+const canvas = document.getElementById("gl");
+const R = makeRenderer(canvas); const scene = new THREE.Scene(); envFor(R, scene);
+const cam = new THREE.PerspectiveCamera(35, 1, .1, 100); cam.position.set(0, 0, 12);
+const key = new THREE.DirectionalLight(0xfff0d6, 2.2); key.position.set(4, 6, 6); scene.add(key);
+const rim = new THREE.DirectionalLight(0xF9B233, 1.4); rim.position.set(-6, -2, -4); scene.add(rim);
+scene.add(new THREE.HemisphereLight(0xfff7e8, 0x2B2E7F, .5));
+
+cam.aspect = innerWidth / innerHeight; cam.fov = innerWidth < innerHeight ? 55 : 35; cam.updateProjectionMatrix(); cam.updateMatrixWorld();
+const GEOS = [fusillo(), rigatone(), farfalla(), tortellino(), raviolo(), rigatone(1.3, .42)];
+const COLS = [PASTA.uovo, PASTA.uovo, PASTA.uovo2, PASTA.uovo, PASTA.spinaci, PASTA.uovo2, PASTA.barbabietola, PASTA.uovo];
+const MATS = {}; const getMat = c => MATS[c] || (MATS[c] = mat(c));
+const pieces = []; const group = new THREE.Group(); scene.add(group);
+const N = mobile ? 22 : 38;
+for (let i = 0; i < N; i++) {
+  const m = new THREE.Mesh(GEOS[i % GEOS.length], getMat(COLS[(i * 7) % COLS.length]));
+  // distribuisci evitando il centro (logo + titolo): scarta i punti che in proiezione cadono nella zona testo
+  let x, y, z, tries = 0; const pv = new THREE.Vector3();
+  do { x = (Math.random() - .5) * (mobile ? 9 : 19); y = (Math.random() - .5) * 11; z = (Math.random() - .5) * 6 - 1.5;
+       pv.set(x, y, z).project(cam); tries++; }
+  while (tries < 200 && ((Math.abs(pv.x) < (mobile ? .75 : .5) && Math.abs(pv.y) < .72) || Math.abs(pv.x) > 1.05 || Math.abs(pv.y) > 1.05));
+  const s = .55 + Math.random() * .7; m.scale.setScalar(s);
+  m.position.set(x, y, z); m.rotation.set(Math.random() * 6, Math.random() * 6, Math.random() * 6);
+  m.userData = { base: m.position.clone(), rs: new THREE.Vector3((Math.random() - .5) * .6, (Math.random() - .5) * .6, (Math.random() - .5) * .4), ph: Math.random() * 6, amp: .15 + Math.random() * .3, scatter: new THREE.Vector3(x * .8, y * .8 + (Math.random() - .5) * 4, 4 + Math.random() * 4), s };
+  m.scale.setScalar(0.0001); group.add(m); pieces.push(m);
+}
+/* farina */
+const FL = mobile ? 500 : 1400, fg = new THREE.BufferGeometry(), fp = new Float32Array(FL * 3), fs = new Float32Array(FL);
+for (let i = 0; i < FL; i++) { fp[i*3] = (Math.random() - .5) * 22; fp[i*3+1] = (Math.random() - .5) * 14; fp[i*3+2] = (Math.random() - .5) * 10; fs[i] = Math.random(); }
+fg.setAttribute("position", new THREE.BufferAttribute(fp, 3)); fg.setAttribute("seed", new THREE.BufferAttribute(fs, 1));
+const flour = new THREE.Points(fg, new THREE.ShaderMaterial({
+  transparent: true, depthWrite: false, uniforms: { t: { value: 0 }, px: { value: DPR } },
+  vertexShader: `attribute float seed;uniform float t;uniform float px;varying float a;
+    void main(){vec3 p=position;p.y+=mod(t*.18*(.4+seed)+seed*14.,14.)-7.;p.x+=sin(t*.5+seed*20.)*.4;
+    vec4 mv=modelViewMatrix*vec4(p,1.);gl_Position=projectionMatrix*mv;gl_PointSize=(2.+seed*5.)*px*(8./-mv.z);a=.25+seed*.55;}`,
+  fragmentShader: `varying float a;void main(){float d=length(gl_PointCoord-.5);if(d>.5)discard;gl_FragColor=vec4(1.,.985,.95,a*smoothstep(.5,.0,d));}`
+}));
+scene.add(flour);
+
+let mx = 0, my = 0, tmx = 0, tmy = 0, scrollP = 0;
+addEventListener("pointermove", e => { tmx = e.clientX / innerWidth - .5; tmy = e.clientY / innerHeight - .5; });
+function resize() { const w = canvas.clientWidth, h = canvas.clientHeight; R.setSize(w, h, false); cam.aspect = w / h; cam.fov = w < h ? 55 : 35; cam.updateProjectionMatrix(); }
+addEventListener("resize", resize); resize();
+
+let heroVisible = true;
+new IntersectionObserver(([e]) => heroVisible = e.isIntersecting).observe(canvas);
+const clock = new THREE.Clock();
+window.__heroIntro = () => pieces.forEach((m, i) => gsap.to(m.scale, { x: m.userData.s, y: m.userData.s, z: m.userData.s, duration: 1.6, delay: .1 + i * .03, ease: "elastic.out(1,.6)" }));
+function loop() {
+  requestAnimationFrame(loop);
+  const t = clock.getElapsedTime();
+  if (!heroVisible) return;
+  mx += (tmx - mx) * .05; my += (tmy - my) * .05;
+  pieces.forEach(m => {
+    const u = m.userData, k = scrollP;
+    m.position.x = THREE.MathUtils.lerp(u.base.x, u.scatter.x, k);
+    m.position.y = THREE.MathUtils.lerp(u.base.y + Math.sin(t * .8 + u.ph) * u.amp, u.scatter.y, k);
+    m.position.z = THREE.MathUtils.lerp(u.base.z, u.scatter.z, k);
+    m.rotation.x += u.rs.x * .01 * (1 + k * 4); m.rotation.y += u.rs.y * .01 * (1 + k * 4); m.rotation.z += u.rs.z * .01;
+  });
+  group.rotation.y = mx * .12; group.rotation.x = my * .08;
+  cam.position.x = mx * 1.2; cam.position.y = -my * .8; cam.lookAt(0, 0, 0);
+  flour.material.uniforms.t.value = t;
+  R.render(scene, cam);
+}
+loop();
+
+/* ================= PIATTO (carbonara) — foto reali: tonnarelli e guanciale cadono e il piatto si riempie con lo scroll ================= */
+const bowlBox = document.getElementById("bowl");
+const bc = document.createElement("canvas"); bowlBox.appendChild(bc); const bx = bc.getContext("2d");
+const mk = document.createElement("canvas"), mkx = mk.getContext("2d"), fl = document.createElement("canvas"), fx = fl.getContext("2d");
+const ldI = s => new Promise(r => { const i = new Image(); i.decoding = "async"; i.onload = () => r(i); i.src = s; });
+let IMG = null;
+const ATL = [[0, 0, 101, 105], [105, 0, 101, 105], [210, 0, 105, 98], [319, 0, 105, 101], [428, 0, 93, 105], [525, 0, 105, 97], [634, 0, 105, 102], [743, 0, 55, 58], [802, 0, 54, 58], [860, 0, 54, 58], [918, 0, 54, 58], [976, 0, 58, 58], [1038, 0, 54, 58], [1096, 0, 57, 58], [1157, 0, 55, 58], [1216, 0, 58, 56]];
+const IS = 1200, CX = 623, CY = 610, RF = 318;   // immagini 1200x1200, centro e raggio della carbonara
+let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const drops = [], NB = mobile ? 44 : 54;
+for (let i = 0; i < NB; i++) {                     // punti di atterraggio a spirale: coprono tutto l'interno
+  const r = Math.sqrt((i + .5) / NB) * RF * .93, a = i * 2.39996 + rnd() * .4;
+  drops.push({ x: CX + Math.cos(a) * r, y: CY + Math.sin(a) * r, rb: 66 + rnd() * 24, start: 0, sp: rnd() < .6 ? Math.floor(rnd() * 7) : 7 + Math.floor(rnd() * 9),
+    r0: rnd() * 6.28, r1: (rnd() - .5) * 5, dx: (rnd() - .5) * 420, dy: -120 - rnd() * 200, wob: rnd() * 6.28 });
+}
+drops.sort(() => rnd() - .5).forEach((d, i) => d.start = i / NB * .8);
+const W = .1, SPREAD = .07;                       // finestra di caduta e di "assestamento" di ogni pezzo
+const easeIn = x => x * x, easeOut = x => 1 - (1 - x) * (1 - x) * (1 - x);
+let BS = 0, OX = 0, OY = 0, dpr = 1;
+function bresize() {
+  dpr = Math.min(2, devicePixelRatio || 1);
+  const w = bowlBox.clientWidth, h = bowlBox.clientHeight; bc.width = w * dpr; bc.height = h * dpr;
+  BS = Math.min(w, h * 1.02) * dpr; OX = (bc.width - BS) / 2; OY = (bc.height - BS) / 2 + h * dpr * .03;
+  mk.width = mk.height = fl.width = fl.height = Math.round(BS); draw(true);
+}
+addEventListener("resize", bresize);
+let bowlOn = false, fillTarget = 0, fill = 0, drawn = -1;
+new IntersectionObserver(([e]) => bowlOn = e.isIntersecting, { threshold: 0 }).observe(bowlBox);
+function draw(force) {
+  if (!IMG || (!force && Math.abs(fill - drawn) < .0004)) return; drawn = fill;
+  const [vuoto, pieno, atl] = IMG, k = BS / IS;
+  bx.clearRect(0, 0, bc.width, bc.height);
+  bx.drawImage(vuoto, OX, OY, BS, BS);
+  // maschera del cibo: ogni pezzo atterrato "apre" la sua zona della foto della ciotola piena
+  mkx.clearRect(0, 0, BS, BS);
+  if (fill > .985) { mkx.fillStyle = "#000"; mkx.fillRect(0, 0, BS, BS); }
+  else drops.forEach(d => {
+    const p = (fill - d.start - W) / SPREAD; if (p <= 0) return;
+    const rr = d.rb * k * easeOut(Math.min(1, p)) * 1.15;
+    const g = mkx.createRadialGradient(d.x * k, d.y * k, rr * .55, d.x * k, d.y * k, rr);
+    g.addColorStop(0, "rgba(0,0,0,1)"); g.addColorStop(1, "rgba(0,0,0,0)");
+    mkx.fillStyle = g; mkx.beginPath(); mkx.arc(d.x * k, d.y * k, rr, 0, 6.29); mkx.fill();
+  });
+  fx.globalCompositeOperation = "source-over"; fx.clearRect(0, 0, BS, BS); fx.drawImage(pieno, 0, 0, BS, BS);
+  fx.globalCompositeOperation = "destination-in"; fx.drawImage(mk, 0, 0); fx.globalCompositeOperation = "source-over";
+  bx.drawImage(fl, OX, OY);
+  // pezzi in caduta (vista dall'alto: arrivano verso la ciotola rimpicciolendo, con la loro ombra)
+  drops.forEach(d => {
+    const t = (fill - d.start) / W; if (t <= 0 || t >= 1 + SPREAD / W) return;
+    const kk = Math.min(1, t), h = 1 - easeIn(kk);
+    const [ax, ay, aw, ah] = ATL[d.sp], sc = k * 1.05 * (1 + h * 1.15);
+    const x = OX + (d.x + d.dx * h) * k, y = OY + (d.y + d.dy * h) * k;
+    const land = t > 1 ? Math.max(0, 1 - (t - 1) * W / SPREAD) : 1;
+    // ombra sul cibo/ceramica
+    bx.save(); bx.globalAlpha = .28 * (1 - h) * land; bx.fillStyle = "#2a1a0a";
+    bx.filter = `blur(${(2 + h * 10) * k * 4}px)`;
+    bx.beginPath(); bx.ellipse(OX + d.x * k + 6 * k, OY + d.y * k + 10 * k, aw * .45 * k * 1.05, ah * .45 * k * 1.05, d.r0, 0, 6.29); bx.fill(); bx.restore();
+    bx.save(); bx.globalAlpha = Math.min(1, t * 5) * land; bx.translate(x, y);
+    bx.rotate(d.r0 + d.r1 * h + Math.sin(d.wob + t * 3) * .1 * h);
+    if (h > .25) bx.filter = `blur(${(h - .25) * 4 * dpr}px)`;
+    bx.drawImage(atl, ax, ay, aw, ah, -aw * sc / 2, -ah * sc / 2, aw * sc, ah * sc); bx.restore();
+  });
+}
+Promise.all([ldI("assets/carbonara_vuoto.webp"), ldI("assets/carbonara_pieno.webp"), ldI("assets/carbonara_pezzi.webp")]).then(a => { IMG = a; bresize(); });
+(function bloop() {
+  requestAnimationFrame(bloop); if (!bowlOn) return;
+  fill += (fillTarget - fill) * .14; draw();
+})();
+window.__three = { pieces, drops, setFill: v => fillTarget = v, setScroll: v => scrollP = v };
+</script>
+
+<script>
+/* ================= GSAP / LENIS ================= */
+gsap.registerPlugin(ScrollTrigger);
+const lenis = new Lenis({ lerp: .09, smoothWheel: true });
+lenis.on("scroll", ScrollTrigger.update);
+gsap.ticker.add(t => lenis.raf(t * 1000)); gsap.ticker.lagSmoothing(0);
+document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener("click", e => { e.preventDefault(); lenis.scrollTo(a.getAttribute("href"), { offset: -60, duration: 1.6 }); }));
+
+/* preloader */
+const L = document.getElementById("loader"), num = L.querySelector(".num"), bar = L.querySelector(".bar i");
+const pr = { v: 0 }; lenis.stop();
+const tl = gsap.timeline();
+tl.to(L.querySelector("img"), { opacity: 1, y: 0, scale: 1, duration: .8, ease: "back.out(1.8)" })
+  .to(pr, { v: 100, duration: 1.4, ease: "power2.inOut", onUpdate: () => { num.textContent = Math.round(pr.v) + "%"; bar.style.width = pr.v + "%"; } }, "<.1")
+  .to(L.querySelectorAll(".curt span"), { scaleY: 1, duration: .55, stagger: .06, ease: "power4.in" })
+  .set(L.querySelector(".in"), { opacity: 0 })
+  .set(L, { background: "transparent" })
+  .to(L.querySelectorAll(".curt span"), { scaleY: 0, transformOrigin: "top", duration: .6, stagger: .06, ease: "power4.out" })
+  .add(() => { L.style.pointerEvents = "none"; lenis.start(); window.__heroIntro && window.__heroIntro(); }, "<")
+  .from(".hero-txt .logo", { scale: .6, opacity: 0, rotation: -6, duration: 1.2, ease: "elastic.out(1,.6)" }, "<.1")
+  .from(".badge", { y: 20, opacity: 0, duration: .6, ease: "back.out(2)" }, "<.35")
+  .to(".hero-txt h1 .w>span", { y: 0, duration: .9, stagger: .06, ease: "power4.out" }, "<.1")
+  .from(".hero-txt .sub", { opacity: 0, y: 14, duration: .7 }, "<.4")
+  .from("nav", { y: -80, duration: .8, ease: "power3.out" }, "<")
+  .add(() => L.remove());
+
+/* hero scroll: la pasta esplode verso la camera, il testo sale */
+ScrollTrigger.create({ trigger: "#hero", start: "top top", end: "bottom top", scrub: true, onUpdate: s => window.__three && window.__three.setScroll(s.progress) });
+gsap.to(".hero-txt", { yPercent: -30, opacity: 0, ease: "none", scrollTrigger: { trigger: "#hero", start: "top top", end: "bottom top", scrub: true } });
+ScrollTrigger.create({ start: 60, onUpdate: s => document.getElementById("nav").classList.toggle("solid", s.scroll() > 60) });
+
+/* titoli a righe */
+document.querySelectorAll(".h2, .big").forEach(h => {
+  if (!h.querySelector(".reveal-line")) return;
+  gsap.from(h.querySelectorAll(".reveal-line>span"), { yPercent: 110, rotate: 3, duration: 1.1, stagger: .1, ease: "power4.out", scrollTrigger: { trigger: h, start: "top 85%" } });
+});
+gsap.utils.toArray(".kicker,.lead,.pills span,.est,.menu-head p,.pill,.fill,.tabs button").forEach(el =>
+  gsap.from(el, { y: 30, opacity: 0, duration: .9, ease: "power3.out", scrollTrigger: { trigger: el, start: "top 90%" } }));
+
+/* telefono 3D */
+const phone = document.getElementById("phone");
+gsap.fromTo(phone, { rotateY: -28, rotateX: 12, y: 80 }, { rotateY: 10, rotateX: -4, y: -40, ease: "none", scrollTrigger: { trigger: "#apertura", start: "top bottom", end: "bottom top", scrub: true } });
+gsap.set(phone, { transformPerspective: 1200 });
+
+/* card menù: entrata 3D + tilt + bagliore */
+gsap.from(".mcard", { rotateX: -40, y: 120, opacity: 0, transformOrigin: "50% 100%", duration: 1.2, stagger: .12, ease: "power4.out", scrollTrigger: { trigger: "#menuGrid", start: "top 80%" } });
+gsap.from(".voce", { x: -20, opacity: 0, duration: .6, stagger: .03, ease: "power3.out", scrollTrigger: { trigger: "#menuGrid", start: "top 70%" } });
+document.querySelectorAll(".mcard").forEach(c => {
+  const glow = c.querySelector(".glow");
+  c.addEventListener("pointermove", e => {
+    const r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+    gsap.to(c, { rotateY: (x - .5) * 10, rotateX: (.5 - y) * 10, duration: .5, ease: "power2.out", transformPerspective: 1000 });
+    glow.style.left = x * 100 + "%"; glow.style.top = y * 100 + "%";
+  });
+  c.addEventListener("pointerleave", () => gsap.to(c, { rotateX: 0, rotateY: 0, duration: .8, ease: "elastic.out(1,.5)" }));
+});
+
+/* poke: sezione bloccata, la ciotola si riempie scorrendo (e si svuota tornando su) */
+ScrollTrigger.create({ trigger: "#poke", start: "top top", end: "+=170%", pin: ".poke-pin", scrub: true,
+  onUpdate: s => { const v = Math.min(1, s.progress / .85); window.__three && window.__three.setFill(v);
+    document.getElementById("fillNum").textContent = Math.round(v * 100) + "%"; document.getElementById("fillBar").style.width = v * 100 + "%"; } });
+
+/* listino */
+gsap.from("#panels .panel.on .lrow, #panels .panel.on h4", { y: 18, opacity: 0, stagger: .02, duration: .5, ease: "power3.out", scrollTrigger: { trigger: "#panels", start: "top 85%" } });
+gsap.to(".listino-m", { rotate: 25, y: 120, ease: "none", scrollTrigger: { trigger: "#listino", scrub: true } });
+
+/* galleria: giostra 3D trascinabile + lightbox */
+(() => {
+  const FOTO = ["02_pasta_e_farina_in_volo", "03_roma_vespa", "04_nonna_tortellini", "05_toscana_500", "06_positano"];
+  const ring = document.getElementById("ring"), stage = document.getElementById("stage");
+  const N = 10, step = 360 / N, cards = [];
+  const cw = () => innerWidth < 700 ? 150 : innerWidth < 1100 ? 210 : 250;
+  function layout() {
+    const w = cw(), R = Math.round((w / 2) / Math.tan(Math.PI / N) * 1.18);
+    stage.style.setProperty("--cw", w + "px");
+    cards.forEach((c, i) => c.style.transform = `rotateY(${i * step}deg) translateZ(${R}px)`);
+  }
+  for (let i = 0; i < N; i++) {
+    const f = FOTO[i % FOTO.length], c = document.createElement("figure"); c.className = "gcard";
+    c.innerHTML = `<img src="assets/foto/${f}.jpg" alt="" loading="lazy" draggable="false"><div class="shade"></div>`; c.dataset.i = i % FOTO.length;
+    ring.appendChild(c); cards.push(c);
+  }
+  layout(); addEventListener("resize", layout);
+  let rot = 0, vel = -.12, drag = false, lastX = 0, moved = 0, tilt = -6;
+  const scrollKick = { v: 0 };
+  stage.addEventListener("pointerdown", e => { drag = true; moved = 0; lastX = e.clientX; stage.classList.add("drag"); });
+  addEventListener("pointermove", e => { if (drag && !(e.buttons & 1) && e.pointerType === "mouse") up(); });
+  stage.addEventListener("pointermove", e => { if (!drag) return; const dx = e.clientX - lastX; lastX = e.clientX; moved += Math.abs(dx); vel = dx * .18; rot += dx * .18; });
+  const up = () => { drag = false; stage.classList.remove("drag"); };
+  stage.addEventListener("pointerup", up); stage.addEventListener("pointercancel", up);
+  stage.addEventListener("click", e => { if (moved > 6) return; const el = document.elementFromPoint(e.clientX, e.clientY)?.closest(".gcard"); if (el) openLb(+el.dataset.i); });
+  ScrollTrigger.create({ trigger: "#galleria", start: "top bottom", end: "bottom top", onUpdate: s => { scrollKick.v = s.getVelocity() * -.0012; } });
+  gsap.ticker.add(() => {
+    if (!drag) { vel += ((-.12) - vel) * .03; rot += vel + scrollKick.v; scrollKick.v *= .9; }
+    ring.style.transform = `translateZ(-120px) rotateX(${tilt}deg) rotateY(${rot}deg)`;
+    cards.forEach((c, i) => { const a = (i * step + rot) * Math.PI / 180, f = Math.cos(a); c.firstElementChild.nextElementSibling.style.opacity = (1 - (f + 1) / 2) * .75; c.style.zIndex = Math.round(f * 100); });
+  });
+  gsap.from(ring, { scale: .4, opacity: 0, duration: 1.6, ease: "power4.out", scrollTrigger: { trigger: "#galleria", start: "top 70%" } });
+  gsap.fromTo(".gal-bg", { xPercent: -42 }, { xPercent: -58, ease: "none", scrollTrigger: { trigger: "#galleria", scrub: true } });
+
+  // lightbox
+  const lb = document.getElementById("lb"), img = lb.querySelector("img"); let cur = 0;
+  function openLb(i) { cur = i; img.src = `assets/foto/${FOTO[i]}.jpg`; lb.classList.add("on"); lenis.stop(); gsap.fromTo(img, { scale: .85, opacity: 0 }, { scale: 1, opacity: 1, duration: .5, ease: "power3.out" }); }
+  function close() { lb.classList.remove("on"); lenis.start(); }
+  const go = d => { cur = (cur + d + FOTO.length) % FOTO.length; img.src = `assets/foto/${FOTO[cur]}.jpg`; gsap.fromTo(img, { x: d * 40, opacity: 0 }, { x: 0, opacity: 1, duration: .4 }); };
+  lb.querySelector(".x").onclick = close; lb.querySelector(".pv").onclick = () => go(-1); lb.querySelector(".nx").onclick = () => go(1);
+  lb.addEventListener("click", e => { if (e.target === lb) close(); });
+  addEventListener("keydown", e => { if (!lb.classList.contains("on")) return; if (e.key === "Escape") close(); if (e.key === "ArrowLeft") go(-1); if (e.key === "ArrowRight") go(1); });
+})();
+
+/* mappa / info */
+gsap.from(".icard", { x: -60, opacity: 0, stagger: .12, duration: 1, ease: "power4.out", scrollTrigger: { trigger: ".dove-grid", start: "top 80%" } });
+gsap.fromTo("#map", { rotateY: -18, rotateX: 8, scale: .9, opacity: 0 }, { rotateY: 0, rotateX: 0, scale: 1, opacity: 1, duration: 1.4, ease: "power4.out", transformPerspective: 1400, scrollTrigger: { trigger: ".dove-grid", start: "top 80%" } });
+
+/* footer */
+gsap.from(".foot-big", { yPercent: 40, opacity: 0, duration: 1.3, ease: "power4.out", scrollTrigger: { trigger: "footer", start: "top 80%" } });
+
+/* video: play solo se visibili */
+document.querySelectorAll("video").forEach(v => new IntersectionObserver(([e]) => e.isIntersecting ? v.play().catch(() => {}) : v.pause()).observe(v));
+addEventListener("load", () => ScrollTrigger.refresh());
+</script>
+</body>
+</html>
